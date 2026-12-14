@@ -1,0 +1,33 @@
+COMO PERSONALIZAR LA APP PARA UN CLIENTE
+========================================
+
+1) Abrí index.html con el Bloc de notas (o cualquier editor de texto).
+   Arriba de todo vas a ver el bloque "CONFIGURACION".
+
+2) Cambiá solo lo que está entre comillas:
+   - marca, duena, cargo, apodo      -> nombre del negocio y de la persona
+   - negocio, clienteIdeal, publico  -> a qué se dedica y a quién le habla
+   - canales, tono, regla            -> cómo vende y cómo habla
+   - colores: principal y acento     -> los dos colores de su marca
+     IMPORTANTE: borrá la parte que dice  ajustes:{ ... }  para que
+     calcule los colores nuevos. Dejá la coma de "acento" bien puesta.
+   - rutina, semana, respuestas      -> su rutina diaria, su cronograma
+     semanal y sus respuestas rápidas.
+
+3) Logo e ícono del cliente:
+   - Copiá su logo a esta carpeta (ej: logo.png) y poné  logo:"logo.png"
+   - Ícono cuadrado 192x192 o más (ej: icon-192.png) y poné  icono:"icon-192.png"
+   - Si querés que la app se instale con su nombre, cambiá también
+     "name" y "short_name" en manifest.json y reemplazá icon-192.png e icon-512.png.
+
+4) Subí TODA la carpeta (index.html, manifest.json y los íconos) a un hosting
+   gratuito (Netlify, GitHub Pages o Cloudflare Pages). Te da un link.
+
+5) El cliente abre el link y lo agrega a su pantalla de inicio:
+   - iPhone (Safari): botón Compartir > "Agregar a la pantalla de inicio".
+   - Android (Chrome): menú de tres puntos > "Agregar a la pantalla de inicio"
+     (o "Instalar app" si aparece).
+   - Compu: abrir el link y guardarlo como favorito, o instalarlo desde el menú de Chrome/Edge.
+
+AVISO PARA EL CLIENTE: sus datos se guardan solo en su celu o compu.
+Que use el botón "Guardar copia" de la pestaña Contactos de vez en cuando.
